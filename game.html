@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f7fb">
+    <meta name="description" content="Play Atari-style Breakout, a browser game by Mofe Adejumo for AI 109.">
+    <title>Atari Breakout | Mofe Adejumo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="breakout.js" defer></script>
+  </head>
+  <body class="game-page">
+    <header class="site-header">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="wordmark" href="index.html#home">MA<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#about">About</a>
+          <a href="index.html#projects">Projects</a>
+          <a class="nav-github" href="https://github.com/mofeadejumo02" target="_blank" rel="noopener noreferrer" aria-label="Open Mofe Adejumo's GitHub profile in a new tab">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="game-main">
+      <div class="game-heading">
+        <div>
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI 109 · PROJECT 2</p>
+          <h1>Atari <span>Breakout.</span></h1>
+          <p>Keep the ball in play, clear the bricks, and see how high you can score.</p>
+        </div>
+        <a class="game-back" href="index.html#projects">← Back to projects</a>
+      </div>
+
+      <section class="game-panel" aria-label="Breakout game">
+        <div class="game-hud" aria-label="Game statistics">
+          <div class="hud-stat">Score<strong id="score">0</strong></div>
+          <div class="hud-stat">Best<strong id="best-score">0</strong></div>
+          <div class="hud-stat">Bricks<strong id="bricks-left">50</strong></div>
+          <div class="hud-stat">Lives<strong id="lives">3</strong></div>
+        </div>
+        <div class="game-canvas-wrap">
+          <canvas id="game-canvas" width="800" height="500" role="img" aria-label="Breakout game board. Use the left and right arrow keys or A and D to move the paddle.">
+            Your browser does not support the canvas needed for this game.
+          </canvas>
+          <div class="game-overlay" id="game-overlay" aria-live="polite">
+            <div class="overlay-card">
+              <h2 id="overlay-title">Ready to play?</h2>
+              <p id="overlay-copy">Use the left and right arrow keys, A and D, or move your pointer to control the paddle. Press Space to pause.</p>
+              <button class="game-button" id="overlay-action" type="button">Start game</button>
+            </div>
+          </div>
+        </div>
+        <div class="game-controls">
+          <p><strong>Controls:</strong> ← → or A / D · Move paddle · Space · Pause or resume · Mouse or touch · Move paddle</p>
+          <button class="game-button" id="game-action" type="button">Start game</button>
+          <p class="game-status" id="game-status" role="status" aria-live="polite">Ready when you are.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html#home">MA<span>.</span></a>
+      <p>Made for AI 109 · 2026</p>
+      <a href="index.html#home">Back to home ↑</a>
+    </footer>
+  </body>
+</html>
