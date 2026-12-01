@@ -1,0 +1,5 @@
+AI 109 Project 2 Feature Selection
+
+Selected feature: An Atari game
+
+I will create a browser-based Atari-style Breakout game. The player will control a paddle to bounce a ball and break bricks. The game will show visible gameplay state, including the paddle, ball, remaining bricks, and score, and will provide clear controls. It will run directly in the browser as a self-contained feature on the second page of my Project 1 website.
